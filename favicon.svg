@@ -1,0 +1,79 @@
+<svg
+    viewBox="0 0 512 512"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <defs>
+      <linearGradient id="saim-hex" x1="80" y1="70" x2="430" y2="450" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#3B9BFF" />
+        <stop offset="48%" stop-color="#0B63CE" />
+        <stop offset="100%" stop-color="#0A3F8F" />
+      </linearGradient>
+      <linearGradient id="saim-ribbon" x1="180" y1="140" x2="330" y2="360" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#64B5F6" />
+        <stop offset="45%" stop-color="#1E88E5" />
+        <stop offset="100%" stop-color="#0B63CE" />
+      </linearGradient>
+      <linearGradient id="saim-ribbon-hi" x1="190" y1="150" x2="320" y2="330" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#E3F2FD" stop-opacity="0.85" />
+        <stop offset="100%" stop-color="#90CAF9" stop-opacity="0" />
+      </linearGradient>
+      <linearGradient id="saim-cube-top" x1="300" y1="250" x2="360" y2="330" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#7ED986" />
+        <stop offset="100%" stop-color="#4CC463" />
+      </linearGradient>
+      <linearGradient id="saim-cube-left" x1="255" y1="300" x2="330" y2="420" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#2E9E4B" />
+        <stop offset="100%" stop-color="#1E8E3E" />
+      </linearGradient>
+      <linearGradient id="saim-cube-right" x1="330" y1="300" x2="410" y2="420" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#1E8E3E" />
+        <stop offset="100%" stop-color="#14652F" />
+      </linearGradient>
+      <filter id="saim-soft" x="-30%" y="-30%" width="160%" height="160%">
+        <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0A3F8F" flood-opacity="0.18" />
+      </filter>
+    </defs>
+
+    {/* Hexagon shell */}
+    <path
+      d="M168 76 H344 A28 28 0 0 1 371 90 L438 226 A30 30 0 0 1 438 252 L371 388 A28 28 0 0 1 344 402 H168 A28 28 0 0 1 141 388 L74 252 A30 30 0 0 1 74 226 L141 90 A28 28 0 0 1 168 76 Z"
+      fill="none"
+      stroke="url(#saim-hex)"
+      stroke-width="30"
+      stroke-linejoin="round"
+      filter="url(#saim-soft)"
+    />
+
+    {/* Ribbon S */}
+    <path
+      d="M318 166 C296 143 232 138 199 164 C166 190 178 224 214 236 C250 248 290 250 304 272 C318 294 300 322 264 327 C232 331 204 320 190 300"
+      fill="none"
+      stroke="url(#saim-ribbon)"
+      stroke-width="44"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M304 158 C284 142 236 140 208 160"
+      fill="none"
+      stroke="url(#saim-ribbon-hi)"
+      stroke-width="12"
+      stroke-linecap="round"
+      opacity="0.9"
+    />
+
+    {/* Isometric cube */}
+    <g stroke-linejoin="round" transform="translate(331 336) translate(20 16) scale(0.84) translate(-331 -336)">
+      <path d="M331 236 L414 282 L331 328 L248 282 Z" fill="url(#saim-cube-top)" />
+      <path d="M248 282 L331 328 V436 L248 390 Z" fill="url(#saim-cube-left)" />
+      <path d="M414 282 L331 328 V436 L414 390 Z" fill="url(#saim-cube-right)" />
+      <path
+        d="M331 328 V436 M248 282 L331 328 L414 282"
+        fill="none"
+        stroke="#E8F5E9"
+        stroke-opacity="0.5"
+        stroke-width="6"
+        stroke-linecap="round"
+      />
+    </g>
+  </svg>

@@ -1,0 +1,10 @@
+# https://www.robotstxt.org/robotstxt.html
+
+User-agent: *
+Allow: /
+Disallow: /verify
+Disallow: /admin
+Disallow: /api/
+
+# Sitemaps
+Sitemap: https://thesaim.xyz/sitemap.xml

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B63CE"/>
+      <stop offset="100%" stop-color="#7DA3BB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <g opacity="0.95">
+    <rect x="450" y="250" width="300" height="190" rx="12" fill="#ffffff"/>
+    <path d="M450 250 L600 355 L750 250" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M470 290 L470 440 M720 290 L720 440 M600 290 L600 440" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+    <rect x="520" y="300" width="160" height="14" rx="7" fill="#0B63CE" opacity="0.85"/>
+    <circle cx="600" cy="250" r="26" fill="#ffffff" opacity="0.9"/>
+  </g>
+  <text x="600" y="620" font-family="system-ui, sans-serif" font-size="64" font-weight="700" fill="#ffffff" text-anchor="middle">Mail</text>
+</svg>
