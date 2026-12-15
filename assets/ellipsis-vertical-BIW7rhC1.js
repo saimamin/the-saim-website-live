@@ -1,1 +1,0 @@
-import{L as c}from"./index-BhoF4Oo8.js";const e={name:"ellipsis-vertical",size:24,node:[["circle",{cx:"12",cy:"12",r:"1",key:"41hilf"}],["circle",{cx:"12",cy:"5",r:"1",key:"gxeob9"}],["circle",{cx:"12",cy:"19",r:"1",key:"lyex9k"}]],aliases:["more-vertical"]};e.node;const r=c(e);export{r as E};
